@@ -1,32 +1,65 @@
-## About Me
+# Hi, I'm a Computer Engineer & Enterprise AI Enthusiast 👋
 
-I am a **Computer Engineer and Software Developer with more than 20 years of professional experience** in software development, enterprise systems, and information technology.
+**Software Developer | Enterprise Systems | SQL Server | Generative AI | RAG | AI Agents**
 
-I started my professional career in **web application development using C# and ASP.NET**, and over the years I have worked extensively with **BPMS, enterprise applications, project monitoring and PMO, management dashboards, and organizational data**.
+I am a **Computer Engineer and Software Developer with 20+ years of professional experience** in software development and enterprise information systems.
 
-My technical experience includes **SQL Server, T-SQL, SSIS, BPMS platforms, data integration, and building data-driven solutions**. I am particularly interested in transforming raw organizational data into meaningful information that can support better decision-making.
+My professional journey started with **C# and ASP.NET web development** and evolved toward **enterprise applications, BPMS, SQL Server, data integration, project monitoring, and management information systems**.
 
-My current focus is on **Generative AI, RAG, Agentic AI, and Enterprise AI**. I am especially interested in building practical AI-powered solutions such as **intelligent enterprise assistants and Chat with SQL systems** that can connect Large Language Models to organizational data and knowledge, allowing users to interact with their information through natural language.
+Today, I am combining this long-term experience in enterprise software and organizational data with modern **Generative AI technologies**.
 
-### Areas of Expertise & Interest
+### 🚀 What I'm Working On
 
-* Software Development
-* C# / ASP.NET
-* SQL Server / T-SQL
-* SSIS & Data Integration
-* BPMS & Business Process Management
-* PMO & Project Monitoring
-* Data Analytics & Management Dashboards
+My current interests are focused on building practical AI solutions for organizations, including:
+
+* **Generative AI & LLM applications**
+* **RAG (Retrieval-Augmented Generation)**
+* **AI Agents & Agentic AI**
+* **Enterprise AI**
+* **Chat with SQL / Natural Language to SQL**
+* **AI-powered enterprise assistants**
+* Connecting LLMs to **organizational data and knowledge**
+* Building intelligent solutions on top of existing enterprise systems
+
+### 🛠️ Technical Background
+
+**Languages & Frameworks**
+
+* C#
+* ASP.NET
 * Python
+* T-SQL
+
+**Data & Enterprise Technologies**
+
+* Microsoft SQL Server
+* SSIS
+* BPMS
+* Enterprise Applications
+* Data Integration
+* Management Dashboards
+
+**AI & Modern Technologies**
+
 * Generative AI
 * Large Language Models (LLMs)
-* RAG (Retrieval-Augmented Generation)
-* AI Agents / Agentic AI
+* RAG
+* AI Agents
+* Natural Language to SQL
 * Enterprise AI
-* AI-powered Business Applications
 
-### My Goal
+### 🎯 My Focus
 
-My goal is to combine **more than two decades of experience in software development and enterprise systems** with modern AI technologies to build practical solutions that go beyond being simply "AI-powered" — solutions that address real business problems and create measurable value for organizations.
+I am particularly interested in the intersection of:
 
-This GitHub contains my projects, experiments, and learning journey across **Software Engineering → Data → Generative AI → Enterprise AI**.
+**Enterprise Software + Organizational Data + Artificial Intelligence**
+
+My goal is to build AI systems that don't just demonstrate what an LLM can do, but actually **solve real business problems, work with real organizational data, and provide practical value**.
+
+### 📌 Projects
+
+This profile contains my experiments, prototypes, and projects as I explore the path from:
+
+**Software Engineering → Data → Generative AI → RAG → AI Agents → Enterprise AI**
+
+I'm continuously learning, building, and experimenting with new ways to bring AI into real-world enterprise applications.
